@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+
+<body>
+    <header class="sticky top-0 text-black ">
+
+        <section class="w-full bg-white shadow-sm shadow-gray-400">
+
+            <div class="max-w-[1536px] h-[70px] py-2 mx-auto flex justify-between items-center px-2 lg:px-0">
+                <!-- header left side  -->
+                <div class="flex gap-[10px] items-center lg:pl-10 ">
+                    <a href="#"><img class="max-h-15" src="images/logo.png" alt=""></a>
+                </div>
+                <!-- header midel nav tages -->
+                <div>
+                    <nav class="hidden lg:block">
+                        <ul class="flex gap-10 font-semibold text-[15px] leading-[100%]">
+                            <li><a href="index.html"
+                                    class="text-red-700 font-bold border-b border-b-[2px] pb-[10px]">Home</a></li>
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="menu.html">menu</a></li>
+                            <li><a href="gallery.html">gallery</a></li>
+                            <li><a href="contact.html">contact</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <!-- header right side  -->
+                <div class="lg:pr-10">
+                    <div class="hidden lg:block">
+                        <a href="">
+                            <button
+                                class="bg-[#C10007] hover:bg-[#650D1B] text-white border border-[#D6A83F] font-semibold text-sm md:text-base py-3.5 px-7 rounded-lg transition-colors cursor-pointer">
+                                Book Table
+                            </button>
+                        </a>
+                    </div>
+
+                    <div class="block lg:hidden">
+                        <i class="fa-solid fa-bars"></i>
+                    </div>
+                </div>
+
+
+            </div>
+
+        </section>
+
+    </header>
+
+</body>
+
+</html>
